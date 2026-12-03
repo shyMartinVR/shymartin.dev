@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle Solver</title>
+  <script type="module" src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <aside>
+    <label for="autoFill">Auto Fill</label>
+    <select id="autoFill">
+      <option value="off">Off</option>
+      <option value="first">First</option>
+      <option value="random">Random</option>
+    </select>
+    <button id="reset">Reset</button>
+    <p>
+      Type your guess.<br>
+      Click cells to change their status.<br>
+      Click Enter to submit.
+    </p>
+    <form id="guessForm" hidden autocomplete="off">
+      <input type="text" placeholder="Type your guess" maxlength="5" name="guess">
+    </form>
+  </aside>
+
+  <main>
+    <div class="possible-words-container">
+      <h2>Possible Words</h2>
+      <div id="possibleWords"></div>
+    </div>
+  </main>
+</body>
+
+</html>
