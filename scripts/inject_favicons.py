@@ -7,6 +7,7 @@ import shutil
 ROOT = Path(".")
 OUTPUT = ROOT / "_site"
 FRAGMENT = ROOT / "includes" / "favicon.html"
+FAVICON = ROOT / "assets" / "favicon" / "favicon.ico"
 
 START = "<!-- FAVICONS:START -->"
 END = "<!-- FAVICONS:END -->"
@@ -24,6 +25,7 @@ if OUTPUT.exists():
     shutil.rmtree(OUTPUT)
 
 OUTPUT.mkdir(parents=True)
+shutil.copy2(FAVICON, OUTPUT / "favicon.ico")
 
 for source in ROOT.rglob("*"):
     if not source.is_file():
