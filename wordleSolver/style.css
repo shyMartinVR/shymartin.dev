@@ -1,0 +1,57 @@
+body {
+  background-color: #121213;
+  color: #ffffff;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 2em auto;
+}
+
+td {
+  width: 3em;
+  height: 3em;
+  text-align: center;
+  font-size: 2.5em;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 2px solid #474749;
+  
+}
+
+.black {
+  background-color: #000000;
+}
+
+.correct {
+  background-color: #538d4e;
+}
+
+.present {
+  background-color: #b59f3b;
+}
+
+.absent {
+  background-color: #242424;
+}
+
+.locked {
+  border-color: #ffffff;
+}
+
+.possible-words-container {
+  margin-top: 2em;
+  text-align: center;
+}
+
+#possibleWords {
+  font-family: monospace;
+  font-size: 1.2em;
+}
+
+@media (min-width: 1000px) {
+  aside {
+    position: absolute;
+    float: left; 
+  }
+}
